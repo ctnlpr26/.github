@@ -214,7 +214,7 @@ Together, we can build the future of Tamil Language Technologies.
 
 🌐 Website: https://www.ctnlpr.com
 
-📧 Email: [mail@ctnlpr.com](mailto:mail@ctnlpr.com)
+📧 Email: [contact@ctnlpr.com](mailto:contact@ctnlpr.com)
 
 🔬 Focus Areas: NLP • AI • Knowledge Engineering • Computational Linguistics • Language Technologies
 
