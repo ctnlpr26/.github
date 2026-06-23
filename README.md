@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ctnlpr-logo.png" width="180" alt="CTNLPR Logo">
+<img src="assets/CTNLPR-Logo-final-01.png" width="180" alt="CTNLPR Logo">
 
 # Center for Tamil Natural Language Processing Research
 
