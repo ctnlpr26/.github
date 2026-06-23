@@ -11,8 +11,8 @@ Building the next generation of Tamil language resources, computational models, 
 
 <p>
   <a href="https://www.ctnlpr.com">Website</a> •
-  <a href="[https://www.ctnlpr.com](https://www.ctnlpr.com/projects/)">Projects</a> •
-  <a href="[https://www.ctnlpr.com](https://www.ctnlpr.com/category/blog/)">Blogs</a>
+  <a href="https://www.ctnlpr.com/projects/">Projects</a> •
+  <a href="https://www.ctnlpr.com/category/blog/">Blogs</a>
 </p>
 
 </div>
